@@ -1,0 +1,11 @@
+#user{
+
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    width: 200px;
+    justify-content: space-between;
+    /* flex-wrap: wrap; */
+    margin-bottom: 5px;
+    /* align-items: center; */
+}
